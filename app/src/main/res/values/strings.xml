@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">POEPart_2</string>
+
+    <!--This is for the Login Screen Page -->
+    <string name="app_logo_description">Application logo</string>
+    <string name="Login_Title">Login</string>
+    <string name="Username">Username</string>
+<string name="Password">Password</string>
+<string name="login_button">Login</string>
+<string name="register_prompt">If you\'re new here, please register</string>
+<string name="Register">Register</string>
+    </resources>
